@@ -23,22 +23,23 @@
 </p>
 
 ### 🚀 Currently building: the 10-website journey
-Ten websites in a row, each harder than the last, all built in the open.
+Ten projects built in the open, each one more ambitious than the last. The portfolio comes last, so it has real work to show.
 
 | # | Project | Status |
 |---|---------|--------|
-| 01 | Portfolio | 🔨 In progress |
-| 02 | Product landing page | ⏳ Planned |
-| 03 | Restaurant site | ⏳ Planned |
-| 04 | Weather dashboard | ⏳ Planned |
-| 05 | Markdown blog | ⏳ Planned |
-| 06 | Online store | ⏳ Planned |
-| 07 | Kanban board | ⏳ Planned |
-| 08 | Real-time chat | ⏳ Planned |
-| 09 | Analytics dashboard | ⏳ Planned |
-| 10 | Full-stack capstone | ⏳ Planned |
+| 01 | [CipherSight](https://github.com/Ciphercoree/ciphersight): AI cybersecurity & digital trust lab | ✅ Shipped |
+| 02 | To be announced | ⏳ Next up |
+| 03 | To be announced | ⏳ Planned |
+| 04 | To be announced | ⏳ Planned |
+| 05 | To be announced | ⏳ Planned |
+| 06 | To be announced | ⏳ Planned |
+| 07 | To be announced | ⏳ Planned |
+| 08 | To be announced | ⏳ Planned |
+| 09 | To be announced | ⏳ Planned |
+| 10 | Portfolio: showcasing all of the above | ⏳ Planned |
 
 ### 📌 Featured projects
+- **[CipherSight](https://github.com/Ciphercoree/ciphersight):** AI cybersecurity lab: private password breach checks, SSRF-safe link inspection and Claude-powered scam analysis. Built with Next.js 16, Motion and Tailwind
 - **[AIU-WORLD](https://github.com/Ciphercoree/AIU-WORLD):** campus portal for Albukhary International University, built with Next.js, React, Tailwind and Supabase
 - **[exam-mastery-200](https://github.com/Ciphercoree/exam-mastery-200):** exam practice app built with React, Vite and Tailwind
 
