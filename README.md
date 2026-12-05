@@ -22,21 +22,11 @@
   <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,supabase,git,github,vscode&perline=12" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind, Supabase, Git, GitHub, VS Code" />
 </p>
 
-### 🚀 Currently building: the 10-website journey
-Ten projects built in the open, each one more ambitious than the last. The portfolio comes last, so it has real work to show.
-
-| # | Project | Status |
-|---|---------|--------|
-| 01 | [CipherSight](https://github.com/Ciphercoree/ciphersight): AI cybersecurity & digital trust lab · [live](https://ciphersight.vercel.app) | ✅ Shipped |
-| 02 | [PROOFSPACE](https://github.com/Ciphercoree/proofspace): proof-of-work skills platform · [live](https://proofspace-pearl.vercel.app) | ✅ Shipped |
-| 03 | To be announced | ⏳ Next up |
-| 04 | To be announced | ⏳ Planned |
-| 05 | To be announced | ⏳ Planned |
-| 06 | To be announced | ⏳ Planned |
-| 07 | To be announced | ⏳ Planned |
-| 08 | To be announced | ⏳ Planned |
-| 09 | To be announced | ⏳ Planned |
-| 10 | Portfolio: showcasing all of the above | ⏳ Planned |
+### 🚀 Recent projects
+| Project | Status |
+|---------|--------|
+| [CipherSight](https://github.com/Ciphercoree/ciphersight): AI cybersecurity & digital trust lab · [live](https://ciphersight.vercel.app) | ✅ Shipped |
+| [PROOFSPACE](https://github.com/Ciphercoree/proofspace): proof-of-work skills platform · [live](https://proofspace-pearl.vercel.app) | ✅ Shipped |
 
 ### 📌 Featured projects
 - **[CipherSight](https://github.com/Ciphercoree/ciphersight):** AI cybersecurity lab: private password breach checks, SSRF-safe link inspection and Claude-powered scam analysis. Built with Next.js 16, Motion and Tailwind
