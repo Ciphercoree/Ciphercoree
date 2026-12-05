@@ -28,7 +28,7 @@ Ten projects built in the open, each one more ambitious than the last. The portf
 | # | Project | Status |
 |---|---------|--------|
 | 01 | [CipherSight](https://github.com/Ciphercoree/ciphersight): AI cybersecurity & digital trust lab · [live](https://ciphersight.vercel.app) | ✅ Shipped |
-| 02 | [PROOFSPACE](https://github.com/Ciphercoree/proofspace): proof-of-work skills platform | 🚧 In progress (phase 4 of 6) |
+| 02 | [PROOFSPACE](https://github.com/Ciphercoree/proofspace): proof-of-work skills platform | 🚧 In progress (phase 5 of 6) |
 | 03 | To be announced | ⏳ Next up |
 | 04 | To be announced | ⏳ Planned |
 | 05 | To be announced | ⏳ Planned |
