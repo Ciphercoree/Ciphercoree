@@ -108,11 +108,11 @@ async function streak(mode) {
 const COLOR = { JavaScript: '#f1e05a', TypeScript: '#3178c6', PHP: '#777bb4', Python: '#3572A5', HTML: '#e34c26', CSS: '#663399' };
 async function projects(mode) {
   await new Card('projects', 1280, 88, mode, 'Projects').title('projects', `ls ~/projects | wc -l  ${cfg.projects.length}`).save();
-  for (const [i, p] of cfg.projects.entries()) { const k = new Card('project-' + (i + 1), 630, 250, mode, `${p.name}: ${p.text} ${p.language}.`), S = k.c.squares, r = dice(parseInt(hash(p.name), 16)); k.sq(36, 40, 16, S[3], 0).text(66, 57, p.name, 27, { bold: 1 });
+  for (const [i, p] of cfg.projects.entries()) { const wide = !i && cfg.projects.length % 2, W = wide ? 1280 : 630, H = wide ? 200 : 250, k = new Card('project-' + (i + 1), W, H, mode, `${p.name}: ${p.text} ${p.language}.`), S = k.c.squares, r = dice(parseInt(hash(p.name), 16)); k.sq(36, 40, 16, S[3], 0).text(66, 57, p.name, 27, { bold: 1 });
     // A small mirrored pattern made from the project's name.
-    for (let y = 0; y < 5; y++) for (let x = 0; x < 3; x++) { const on = r() < .55, f = on ? S[2 + Math.floor(r() * 2)] : S[0]; for (const q of x === 2 ? [2] : [x, 4 - x]) k.sq(506 + q * 18, 32 + y * 18, 15, f, .3 + (q + y) * .09); }
-    wrap(p.text, 33).slice(0, 4).forEach((l, j) => k.text(36, 97 + j * 27, l, 19, { fill: k.c.dim })); let x = 36; k.add(`<circle cx="${x + 7}" cy="218" r="7" fill="${COLOR[p.language] || S[3]}"/>`).text(x + 22, 224, p.language, 17, {}); x += 22 + p.language.length * 10.2 + 24;
-    for (const t of p.tags) { const w = t.length * 9 + 22; k.add(`<rect x="${n1(x)}" y="204" width="${w}" height="28" rx="7" fill="${k.c.tile}" stroke="${k.c.border}"/>`).text(x + 11, 223, t, 15, { fill: k.c.accent }); x += w + 8; } await k.save(); }
+    for (let y = 0; y < 5; y++) for (let x = 0; x < 3; x++) { const on = r() < .55, f = on ? S[2 + Math.floor(r() * 2)] : S[0]; for (const q of x === 2 ? [2] : [x, 4 - x]) k.sq(W - 124 + q * 18, 32 + y * 18, 15, f, .3 + (q + y) * .09); }
+    wrap(p.text, wide ? 78 : 33).slice(0, 4).forEach((l, j) => k.text(36, 97 + j * 27, l, 19, { fill: k.c.dim })); let x = 36; k.add(`<circle cx="${x + 7}" cy="${H - 32}" r="7" fill="${COLOR[p.language] || S[3]}"/>`).text(x + 22, H - 26, p.language, 17, {}); x += 22 + p.language.length * 10.2 + 24;
+    for (const t of p.tags) { const w = t.length * 9 + 22; k.add(`<rect x="${n1(x)}" y="${H - 46}" width="${w}" height="28" rx="7" fill="${k.c.tile}" stroke="${k.c.border}"/>`).text(x + 11, H - 27, t, 15, { fill: k.c.accent }); x += w + 8; } await k.save(); }
 }
 async function links(mode) { for (const l of cfg.links) { const k = new Card('link-' + l.name.toLowerCase(), 300, 96, mode, l.name), w = 40 + 16 + l.name.length * 16.8, x = (300 - w) / 2; k.add(logo(k, l.name, x, 28, 40)).text(x + 56, 58, l.name, 28, { bold: 1 }); await k.save(); } }
 async function footer(mode) {
@@ -123,6 +123,7 @@ const k0 = m => cfg.colours[m].dim;
 rmSync(new URL('cards/', here), { recursive: true, force: true }); mkdirSync(new URL('cards/', here)); const alts = {}; { const save = Card.prototype.save; Card.prototype.save = function () { alts[this.name] = this.alt; return save.call(this); }; }
 for (const mode of ['light', 'dark']) for (const draw of [header, about, stack, stats, languages, streak, projects, links, footer]) await draw(mode);
 const pic = (name, width, link) => { const x = `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img src="profile/cards/${name}-light.svg" width="${width}" alt="${esc(alts[name])}"></picture>`; return link ? `<a href="${esc(link)}">${x}</a>` : x; };
-const P = cfg.projects.map((p, i) => pic('project-' + (i + 1), '49%', p.link)), pairs = P.reduce((a, x, i) => { i % 2 ? a[a.length - 1] += '\n' + x : a.push(x); return a; }, []);
+// With an odd number of projects the first one gets a full-width card.
+const odd = cfg.projects.length % 2, P = cfg.projects.map((p, i) => pic('project-' + (i + 1), odd && !i ? '100%' : '49%', p.link)), pairs = P.reduce((a, x, i) => { (odd ? i && i % 2 === 0 : i % 2) ? a[a.length - 1] += '\n' + x : a.push(x); return a; }, []);
 writeFileSync(new URL('../README.md', here), ['<!-- Drawn by profile/render.mjs. Edit profile/config.json instead of this file. -->', ...['header', 'about', 'stack'].map(n => pic(n, '100%')), pic('stats', '49%') + '\n' + pic('languages', '49%'), pic('streak', '100%'), pic('projects', '100%'), ...pairs, cfg.links.map(l => pic('link-' + l.name.toLowerCase(), '23%', l.link)).join('\n'), pic('footer', '100%')].map((s, i) => i ? `<p align="center">\n${s}\n</p>` : s).join('\n\n') + '\n');
 console.log(`Drew ${Object.keys(alts).length} cards in light and dark${real ? '' : ' with sample data'}.`);

@@ -7,7 +7,6 @@
   "about": [
     { "date": "2026-12-24", "text": "shipping AIUSphere, a campus social app that runs 24/7" },
     { "date": "2026-12-23", "text": "published Kedai Segar and a children's story that reads aloud" },
-    { "date": "2026-12-16", "text": "built ClearLetter, which checks AI answers against the letter" },
     { "date": "2026-12-04", "text": "started PROOFSPACE, a proof-of-work platform for skills" },
     { "date": "2026-12-04", "text": "started CipherSight, a lab for checking links and scams" },
     { "date": "2025-12-13", "text": "init: Computer Science student joins GitHub" }
@@ -17,7 +16,6 @@
     { "name": "AIUSphere", "link": "https://app.aiusphere.workers.dev", "text": "A campus social app with live chat, calls, events and a campus map. Student-built, not official.", "language": "JavaScript", "tags": ["live", "cloudflare", "private code"] },
     { "name": "CipherSight", "link": "https://github.com/Ciphercoree/ciphersight", "text": "Check a password, link or message before you trust it. Your data stays with you.", "language": "TypeScript", "tags": ["nextjs", "security", "ai"] },
     { "name": "PROOFSPACE", "link": "https://github.com/Ciphercoree/proofspace", "text": "Skills backed by real work, not just a CV. Profiles, evidence and a job marketplace.", "language": "TypeScript", "tags": ["nextjs", "supabase"] },
-    { "name": "ClearLetter", "link": "https://github.com/Ciphercoree/clearletter", "text": "Turns an official letter into a checklist, with the exact line behind every answer.", "language": "TypeScript", "tags": ["ai", "students"] },
     { "name": "Kedai Segar", "link": "https://github.com/Ciphercoree/Kedai-Segar", "text": "A grocery shop with live stock that can't oversell, and private staff pages.", "language": "PHP", "tags": ["javascript", "sqlite", "live"] },
     { "name": "Nobody sat with Croc", "link": "https://github.com/Ciphercoree/Animal-Story", "text": "A children's story that reads itself aloud, with games. It works offline too.", "language": "JavaScript", "tags": ["story", "offline", "live"] }
   ],
