@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, as a git log: shipping AIUSphere, a campus social app that runs 24/7 (today); published Kedai Segar and a children's story that reads aloud (this week); started PROOFSPACE, a proof-of-work platform for skills (Dec 2026); started CipherSight, a lab for checking links and scams (Dec 2026); init: Computer Science student joins GitHub (Dec 2025)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About, as a git log: shipping AIUSphere, a campus social app that runs 24/7 (this week); published Kedai Segar and a children's story that reads aloud (this week); started PROOFSPACE, a proof-of-work platform for skills (Dec 2026); started CipherSight, a lab for checking links and scams (Dec 2026); init: Computer Science student joins GitHub (Dec 2025)."></picture>
 </p>
 
 <p align="center">
