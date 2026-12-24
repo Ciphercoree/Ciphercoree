@@ -34,8 +34,6 @@
 ### 📌 Featured projects
 - **[CipherSight](https://github.com/Ciphercoree/ciphersight):** AI cybersecurity lab: private password breach checks, SSRF-safe link inspection and Claude-powered scam analysis. Built with Next.js 16, Motion and Tailwind
 - **[PROOFSPACE](https://github.com/Ciphercoree/proofspace):** proof-of-work skills platform: profiles, skill evidence, an opportunity marketplace and Employer Studio. Built with Next.js 16, TypeScript and Supabase (Row Level Security), tested with Playwright
-- **[AIU-WORLD](https://github.com/Ciphercoree/AIU-WORLD):** campus portal for Albukhary International University, built with Next.js, React, Tailwind and Supabase
-- **[exam-mastery-200](https://github.com/Ciphercoree/exam-mastery-200):** exam practice app built with React, Vite and Tailwind
 
 ---
 <p align="center"><i>Thanks for stopping by ⭐</i></p>
