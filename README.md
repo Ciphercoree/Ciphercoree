@@ -1,39 +1,39 @@
-<h1 align="center">Hi, I'm Ciphercore 👋</h1>
-
 <p align="center">
-  <b>Website & front-end developer</b> · Computer Science student · 📍 Malaysia
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.svg" /><img src="assets/banner.svg" width="100%" alt="Ciphercore. Musa Abdulkodir Olayiwola: I design, build and ship websites." /></picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/musa-abdulkodir-olayiwola-6725923b5/"><img src="https://img.shields.io/badge/LinkedIn-Musa_Abdulkodir_Olayiwola-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Musa Abdulkodir Olayiwola" /></a>
-  <a href="https://x.com/ciphercoree"><img src="https://img.shields.io/badge/X-@ciphercoree-000000?style=for-the-badge&logo=x&logoColor=white" alt="X: @ciphercoree" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Ciphercoree&style=for-the-badge&color=7c5cff&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+I'm a Computer Science student in Malaysia. I build responsive, accessible websites and take them all the way to live. I use AI tools such as Claude Code while I work, and I own the requirements, decisions, review, testing and deployment.
 
----
+**Open to freelance, part-time and remote work.**
 
-### 🧑‍💻 About me
-- 🐍 I write **Python** and build real-world **command-line applications**
-- 🌐 I build and deploy **responsive, accessible websites** with React, Next.js, TypeScript and Supabase
-- 🤖 I use **AI-assisted development** (Claude Code) and own the requirements, decisions, review, testing and deployment
-- ⚙️ I'm curious about **low-level programming and systems**
-- 💼 Open to **part-time, freelance and remote** website and front-end work
-- 🌱 My motto: *ship, learn, repeat*
-
-### 🛠️ Tech stack
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nextjs,tailwind,supabase,git,github,vscode&perline=12" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind, Supabase, Git, GitHub, VS Code" />
+  <a href="https://www.linkedin.com/in/musa-abdulkodir-olayiwola-6725923b5/"><img src="assets/linkedin.svg" height="46" alt="Message me on LinkedIn" /></a>
+  <a href="https://x.com/ciphercoree"><img src="assets/x.svg" height="46" alt="Follow @ciphercoree on X" /></a>
 </p>
 
-### 🚀 Recent projects
-| Project | Status |
-|---------|--------|
-| [CipherSight](https://github.com/Ciphercoree/ciphersight): AI cybersecurity & digital trust lab · [live](https://ciphersight.vercel.app) | ✅ Shipped |
-| [PROOFSPACE](https://github.com/Ciphercoree/proofspace): proof-of-work skills platform · [live](https://proofspace-pearl.vercel.app) | ✅ Shipped |
+## Live projects
 
-### 📌 Featured projects
-- **[CipherSight](https://github.com/Ciphercoree/ciphersight):** AI cybersecurity lab: private password breach checks, SSRF-safe link inspection and Claude-powered scam analysis. Built with Next.js 16, Motion and Tailwind
-- **[PROOFSPACE](https://github.com/Ciphercoree/proofspace):** proof-of-work skills platform: profiles, skill evidence, an opportunity marketplace and Employer Studio. Built with Next.js 16, TypeScript and Supabase (Row Level Security), tested with Playwright
+Click a picture to open the site.
 
----
-<p align="center"><i>Thanks for stopping by ⭐</i></p>
+<p align="center">
+  <a href="https://ciphersight.vercel.app"><img src="assets/ciphersight.webp" width="395" alt="CipherSight: check a password, link or message before you trust it" /></a>
+  <a href="https://proofspace-pearl.vercel.app"><img src="assets/proofspace.webp" width="395" alt="PROOFSPACE: skills backed by real work, not just a CV" /></a>
+  <a href="https://ciphercoree.github.io/Kedai-Segar/"><img src="assets/kedai.webp" width="395" alt="Kedai Segar: a grocery shop with live stock and staff pages" /></a>
+  <a href="https://ciphercoree.github.io/Animal-Story/"><img src="assets/story.webp" width="395" alt="Nobody sat with Croc: a children's story that reads itself aloud" /></a>
+</p>
+
+| Project | What's interesting inside | Built with |
+|---|---|---|
+| [**CipherSight**](https://github.com/Ciphercoree/ciphersight) | Password breach checks where the password never leaves the browser, a safe link inspector and AI scam analysis | Next.js, TypeScript, Claude API |
+| [**PROOFSPACE**](https://github.com/Ciphercoree/proofspace) | Four clear levels of proof for every skill, a job marketplace and database rules that protect each user's data | Next.js, TypeScript, Supabase |
+| [**Kedai Segar**](https://github.com/Ciphercoree/Kedai-Segar) | Live stock that can't oversell, order tracking and private staff pages | JavaScript, PHP, SQLite |
+| [**Nobody sat with Croc**](https://github.com/Ciphercoree/Animal-Story) | Read-aloud with word highlighting, games, and it works offline | HTML, CSS, JavaScript |
+| [**ClearLetter**](https://github.com/Ciphercoree/clearletter) | Turns an official letter into a checklist, and checks every AI answer against the letter itself | TypeScript, AI |
+
+## What I work with
+
+**Websites:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML and CSS<br />
+**Data and servers:** Supabase, PostgreSQL, SQLite, PHP<br />
+**Also:** Python command-line apps, Git, GitHub and Vercel
+
+*Ship, learn, repeat.*
