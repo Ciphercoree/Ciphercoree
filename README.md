@@ -1,7 +1,7 @@
 <!-- Drawn by profile/render.mjs. Edit profile/config.json instead of this file. -->
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="MUSA. I design, build and ship websites. Malaysia. Open to freelance, part-time and remote work."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="MUSA. Full Stack Developer, Software Engineer, Cybersecurity. Malaysia. Open to freelance, part-time and remote work."></picture>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub numbers: 25 commits, 7 repos, 4 stars, 7 active days, 8 languages."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub numbers: 25 commits, 7 repos, 4 stars, 5 active days, 8 languages."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages in public code: TypeScript 67%, JavaScript 13%, PLpgSQL 9%, CSS 5%, HTML 3%, Other 3%."></picture>
 </p>
 
