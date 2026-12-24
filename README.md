@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub numbers: 27 commits, 8 repos, 4 stars, 5 active days, 8 languages."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Public GitHub numbers: 28 commits, 8 repos, 4 stars, 7 active days, 8 languages."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages in public code: TypeScript 67%, JavaScript 13%, PLpgSQL 9%, CSS 5%, HTML 3%, Other 3%."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="35 contributions in the last year. Current streak 2 days. Longest streak 2 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="36 contributions in the last year. Current streak 2 days. Longest streak 2 days."></picture>
 </p>
 
 <p align="center">
