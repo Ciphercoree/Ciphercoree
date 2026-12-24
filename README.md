@@ -8,7 +8,7 @@ I'm a Computer Science student in Malaysia. I build responsive, accessible websi
 
 <p>
   <a href="https://www.linkedin.com/in/musa-abdulkodir-olayiwola-6725923b5/"><img src="assets/linkedin.svg" height="46" alt="Message me on LinkedIn" /></a>
-  <a href="https://x.com/ciphercoree"><img src="assets/x.svg" height="46" alt="Follow @ciphercoree on X" /></a>
+  <a href="https://x.com/Ciphercore_X"><img src="assets/x-button.svg" height="46" alt="Follow @Ciphercore_X on X" /></a>
 </p>
 
 ## Live projects
