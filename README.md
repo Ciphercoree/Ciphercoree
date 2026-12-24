@@ -16,6 +16,7 @@ I'm a Computer Science student in Malaysia. I build responsive, accessible websi
 Click a picture to open the site.
 
 <p align="center">
+  <a href="https://app.aiusphere.workers.dev"><img src="assets/aiusphere.webp" width="794" alt="AIUSphere: a campus social app with chats, calls, events, study notes and a campus map" /></a>
   <a href="https://ciphersight.vercel.app"><img src="assets/ciphersight.webp" width="395" alt="CipherSight: check a password, link or message before you trust it" /></a>
   <a href="https://proofspace-pearl.vercel.app"><img src="assets/proofspace.webp" width="395" alt="PROOFSPACE: skills backed by real work, not just a CV" /></a>
   <a href="https://ciphercoree.github.io/Kedai-Segar/"><img src="assets/kedai.webp" width="395" alt="Kedai Segar: a grocery shop with live stock and staff pages" /></a>
@@ -24,6 +25,7 @@ Click a picture to open the site.
 
 | Project | What's interesting inside | Built with |
 |---|---|---|
+| [**AIUSphere**](https://app.aiusphere.workers.dev) | Live chat and calls, an installable phone app, and it runs around the clock on Cloudflare. Student-built, not an official AIU service. The code is private | JavaScript, Node.js, SQLite, Cloudflare |
 | [**CipherSight**](https://github.com/Ciphercoree/ciphersight) | Password breach checks where the password never leaves the browser, a safe link inspector and AI scam analysis | Next.js, TypeScript, Claude API |
 | [**PROOFSPACE**](https://github.com/Ciphercoree/proofspace) | Four clear levels of proof for every skill, a job marketplace and database rules that protect each user's data | Next.js, TypeScript, Supabase |
 | [**Kedai Segar**](https://github.com/Ciphercoree/Kedai-Segar) | Live stock that can't oversell, order tracking and private staff pages | JavaScript, PHP, SQLite |
